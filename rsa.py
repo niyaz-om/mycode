@@ -232,12 +232,12 @@ if __name__ == "__main__":
     pub, priv = build_rsa_keys(modulus_bits=modulus_bits, verbose=True)
 
     encrypted = rsa_encrypt(pub, msg_bytes, label=label_bytes, verbose=True)
-    print(f"\n[🔒] Полный шифртекст (hex): {encrypted.hex()}")
+    print(f"\n[] Полный шифртекст (hex): {encrypted.hex()}")
 
     decrypted = rsa_decrypt(priv, encrypted, label=label_bytes, verbose=True)
     decrypted_text = decrypted.decode("utf-8")
-    print(f"\n[🔓] Расшифрованный текст: {decrypted_text}")
+    print(f"\n[] Расшифрованный текст: {decrypted_text}")
 
     if decrypted_text == user_text:
-        print("\n✅ Успешно! Исходный текст полностью восстановлен.")
+        print("\n Успешно! Исходный текст полностью восстановлен.")
 ы
